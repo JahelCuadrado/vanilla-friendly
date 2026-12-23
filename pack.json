@@ -1,0 +1,46 @@
+{
+  "name": "Vanilla Friendly",
+  "version": "0.1.0",
+  "summary": "Vanilla Minecraft, just more comfortable: quality of life and performance, with no new blocks or items.",
+  "minecraft": "26.3",
+  "own": [
+    "ghast-glide",
+    "shulker-toolkit",
+    "handy-tables",
+    "cheat-sheet",
+    "open-doors",
+    "schematic-vault",
+    "hanging-bridges",
+    "festive-seasons"
+  ],
+  "performance": [
+    "sodium",
+    "lithium",
+    "ferrite-core",
+    "entityculling",
+    "immediatelyfast",
+    "moreculling",
+    "modernfix-mvus",
+    "badoptimizations",
+    "clumps",
+    "dynamic-fps"
+  ],
+  "comfort": [
+    "modmenu",
+    "appleskin",
+    "inventory-management",
+    "zoomify",
+    "lambdynamiclights",
+    "better-mount-hud",
+    "morechathistory",
+    "litematica"
+  ],
+  "libraries": [
+    "fabric-api",
+    "fabric-language-kotlin",
+    "yacl",
+    "cloth-config",
+    "placeholder-api",
+    "malilib"
+  ]
+}
